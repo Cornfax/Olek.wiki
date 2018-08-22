@@ -1,35 +1,43 @@
 <!-- TITLE: Mettbröttchen -->
 <!-- SUBTITLE: Ein "Mettbröttchen" ist Nahrungsmittel, welches euren Hunger gut stillt.  -->
-# Allgemein
+# Mettbröttchen
 ![Mettbröttchen ](https://pic.statev.de/i/HvWv0.png "Mettbröttchen")
-Aus Baumstämmen kann man im Sägewerk Holzbretter oder Papier fertigen.
+Mettbröttchen sind Nahrungsmittel, welches euren Hunger gut stillt. ``
 
-## Benötigtes Werkzeug
-- <a href="/crafting/werkzeuge/axt" style="text-decoration: none;">Axt</a><br><br>
+<!-- TITLE: Donut -->
+<!-- SUBTITLE: "Donut" ist ein Nahrungsmittel -->
 
-## Zugelassene Fahrzeuge
-- Mercedes G-Klasse W465 (Dubsta3)
-- Guardian (Guardian)
-- Bison K1 (Bison)
-- Rat-Loader (Ratloader2)
-- Land Rover Wolf (Bodhi2)
-- Citroën Méhari (Kalahari)
-- Chevrolet El Camino (Picador)
-- Holztrailer (Trailerlogs)
-- Chevrolet C (Bobcatxl)
-- F-Series Van (Slamvan)
-- F-Series Van K3 (Slamvan3)<br><br>
-
-## Orte
-Baumstämme werden auf der Karte mit einer dunkelgrünen Flagge dargestellt und sind hauptsächlich am
-See in Sandy Shores und am zugehörigen Flusslauf zu finden.
-
-<table>
-	<tr>
-	 <td><img src="https://pic.statev.de/i/gvYX.png"></td>
-	 <td><img src="https://pic.statev.de/i/gs80.png"></td>
-	 <td><img src="https://pic.statev.de/i/g7DU.png"></td>
-	</tr>
-</table><br><hr>
+# Donut
+![Donut](https://pic.statev.de/i/mKt6.png "Donut")`{.align-right}`
+Ein leckerer, mit Glasur überzogener Donut.. Wer kann sich das nur entgehen lassen?
+Um diesen herzustellen, muss man die Ressourcen in einem Restaurant verarbeiten.
+## Benötigte Ressourcen zur Herstellung
+<table class="table-fill">
+    <thead>
+        <tr>
+            <th class="text-left">Ware / Güter</th>
+            <th class="text-left">Anzahl</th>
+        </tr>
+    </thead>
+    <tbody class="table-hover">
+        <tr>
+            <td class="text-left"><a href="/crafting/gueter/packung-zucker" style="text-decoration: none;">Packung Zucker</a></td>
+            <td class="text-left">1</td>
+		</tr>
+		<tr>
+            <td class="text-left"><a href="/crafting/gueter/sack-mehl" style="text-decoration: none;">Packung Mehl</a></td>
+            <td class="text-left">1</td>
+		</tr>
+		<tr>
+            <td class="text-left"><a href="/crafting/gueter/liter-wasser" style="text-decoration: none;">Liter Wasser</a></td>
+            <td class="text-left">1</td>
+		</tr>
+    </tbody>
+</table>
+												
+## Herstellungsort
+- Restaurant
+<br>
+<hr>
 <div style="display:block; text-align:left; float:left;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="javascript:history.back()">Zur&uuml;ck</a></div>
 <div style="display:block; text-align:right;"><a href="javascript:history.forward()">Weiter</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
