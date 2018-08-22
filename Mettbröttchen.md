@@ -1,7 +1,7 @@
 <!-- TITLE: Mettbröttchen -->
-<!-- SUBTITLE: Ein "Baumstamm" ist eine Ressource, die gesammelt werden muss.  -->
+<!-- SUBTITLE: Ein "Mettbröttchen" ist Nahrungsmittel, welches euren Hunger gut stillt.  -->
 # Allgemein
-![Mettbröttchen ](https://pic.statev.de/i/gixA.png "Baumstamm")
+![Mettbröttchen ](https://pic.statev.de/i/HvWv0.png "Mettbröttchen")
 Aus Baumstämmen kann man im Sägewerk Holzbretter oder Papier fertigen.
 
 ## Benötigtes Werkzeug
