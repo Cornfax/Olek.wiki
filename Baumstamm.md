@@ -1,7 +1,7 @@
-<!-- TITLE: Mettbr&umlottchen -->
+<!-- TITLE: Mettbröttchen -->
 <!-- SUBTITLE: Ein "Baumstamm" ist eine Ressource, die gesammelt werden muss.  -->
 # Allgemein
-![Mettbr&umlottchen](https://pic.statev.de/i/gixA.png "Baumstamm"){.align-right}
+![Mettbröttchen ](https://pic.statev.de/i/gixA.png "Baumstamm")
 Aus Baumstämmen kann man im Sägewerk Holzbretter oder Papier fertigen.
 
 ## Benötigtes Werkzeug
